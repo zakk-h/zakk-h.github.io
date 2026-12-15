@@ -25,9 +25,9 @@ Previously, I have worked on **geometric data analysis** problems, including **r
 - **November 2026** — ArborEnum was accepted to AAAI 2027.
 - **September 2026** — Multistage Defer Trees was accepted to NeurIPS 2026. See you in Sydney!
 - **April 2026** — PRAXIS was accepted to ICML 2026 with unanimous 5s (strong accepts).
-- **March 2026** — Two papers were accepted to workshops at ICLR 2026 (GRaM and Re-Align).
+- **March 2026** — Two papers on rigid-invariant optimal transport were accepted to the GRaM and Re-Align workshops at ICLR 2026.
 - **January 2026** — I’m presenting RISWIE at the Joint Mathematics Meetings.
 - **November 2025** — Our paper on radiology reports was accepted to the proceedings track at ML4H 2025.
-- **October 2025** — Two papers were accepted to workshops at NeurIPS 2025 (Imageomics and MLxOR).
+- **October 2025** — Our papers on LicketyRESPLIT (MLxOR) and shape matching (Imageomics) were accepted to workshops at NeurIPS 2025.
 
 ---
