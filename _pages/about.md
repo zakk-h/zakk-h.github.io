@@ -21,7 +21,7 @@ Previously, I have worked on **geometric data analysis** problems, including **r
 
 ## News
 
-- **January 2027** — Four papers were accepted to workshops at AAAI 2027.
+- **January 2027** — Four papers were accepted to the MultiRobust and HAIC workshops at AAAI 2027.
 - **December 2026** — I was named a runner-up for the 2027 CRA Outstanding Undergraduate Researcher Award.
 - **November 2026** — ArborEnum was accepted to AAAI 2027 as an oral presentation.
 - **September 2026** — Multistage Defer Trees was accepted to NeurIPS 2026. See you in Sydney!
